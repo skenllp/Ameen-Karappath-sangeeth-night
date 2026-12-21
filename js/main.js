@@ -640,10 +640,10 @@
   }
 
   /* ---------------------------------------------------------
-     8 · Countdown  ·  22 Dec 2026, 6:00 PM IST (Sangeeth Night)
+     8 · Countdown  ·  17 Jan 2027, 7:00 PM GST (Nikkah & Reception)
      --------------------------------------------------------- */
   (function countdown() {
-    var target = new Date('2026-12-22T18:00:00+05:30').getTime();
+    var target = new Date('2027-01-17T19:00:00+04:00').getTime();
     var d = document.getElementById('cdD'),
         h = document.getElementById('cdH'),
         m = document.getElementById('cdM'),
